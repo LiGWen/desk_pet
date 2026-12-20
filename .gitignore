@@ -1,0 +1,24 @@
+# ---- 构建产物 ----
+out/
+target/
+build/
+dist/
+
+# ---- 本地工具（Inno Setup / JDK 等，按 docs/安装说明.md 自行准备） ----
+tools/
+
+# ---- 开发期素材与调试脚本（不参与打包；宣传片工程体积较大） ----
+dev/
+*.class
+*.log
+
+# ---- IDE / 系统 ----
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ---- WorkBuddy ----
+.workbuddy/
+*.miora

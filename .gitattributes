@@ -1,0 +1,15 @@
+# 文本换行与二进制文件保护
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.exe binary
+*.jar binary
+*.mp4 binary
+*.gif binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
